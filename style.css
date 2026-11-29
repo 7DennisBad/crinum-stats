@@ -1,1 +1,2 @@
 body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1b1d24}h1{font-size:28px}a{color:#c4163f}
+.knopf{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#c4163f;color:#fff;text-decoration:none;font-weight:600}

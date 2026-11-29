@@ -1,8 +1,9 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Crinum Stats – Login</title><link rel="stylesheet" href="style.css">
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Crinum Stats – Login</title><link rel="stylesheet" href="style.css">
 <h1>Almost done…</h1><p id="m">Forwarding to the private dashboard.</p>
 <script>
-// Leitet den TikTok-Login (code, state) an das private Dashboard im Heimnetz/VPN weiter; hier wird nichts gespeichert.
+// Leitet den TikTok-Login (code, state bzw. error) an den Crinum-Stats-Dienst im Heimnetz/VPN weiter; hier wird nichts gespeichert.
 var q=location.search;
-if(/[?&]code=/.test(q)){location.replace('http://192.168.178.40:8081/portal/tiktok/callback'+q);}
+if(/[?&](code|error)=/.test(q)&&/[?&]state=/.test(q)){location.replace('http://192.168.178.28:8102/callback'+q);}
 else{document.getElementById('m').textContent='No login code received. Please start again from the dashboard.';}
-</script></html>
+</script>
+<noscript><p>Please enable JavaScript to finish the login.</p></noscript></html>
